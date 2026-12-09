@@ -5,97 +5,97 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 <!-- UPSTREAM-TRACKER:BEGIN -->
 
-**89 pull requests accepted upstream · 106 theorems with linked proofs · 49 open** <sub>(updated 2026-12-09)</sub>
+**89 pull requests accepted upstream · 109 theorems with linked proofs · 49 open** <sub>(updated 2026-12-09)</sub>
 
 #### Google DeepMind · formal-conjectures
 
-<details><summary><b>83 accepted</b> · 106 theorems</summary>
+<details><summary><b>83 accepted</b> · 109 theorems</summary>
 
 | Merged | PR | What landed |
 |---|---|---|
-| 2026-12-09 | [#9306](https://github.com/google-deepmind/formal-conjectures/pull/9306) | ErdosProblems/794: `frankl_furedi` |
-| 2026-12-09 | [#8781](https://github.com/google-deepmind/formal-conjectures/pull/8781) | WrittenOnTheWallII/GraphConjecture24: `conjecture24` |
-| 2026-12-08 | [#9307](https://github.com/google-deepmind/formal-conjectures/pull/9307) | GreensOpenProblems/38: `best_upper` |
-| 2026-12-08 | [#9305](https://github.com/google-deepmind/formal-conjectures/pull/9305) | ErdosProblems/1079: `erdos_1079` |
-| 2026-12-08 | [#8983](https://github.com/google-deepmind/formal-conjectures/pull/8983) | ErdosProblems/297: `steinerberger` |
-| 2026-12-08 | [#8982](https://github.com/google-deepmind/formal-conjectures/pull/8982) | ErdosProblems/560: `lower_bound`, `upper_bound` |
-| 2026-12-08 | [#8981](https://github.com/google-deepmind/formal-conjectures/pull/8981) | ErdosProblems/368: `subpower` |
-| 2026-12-08 | [#8980](https://github.com/google-deepmind/formal-conjectures/pull/8980) | ErdosProblems/205: `parts.i`, `parts.ii`, `parts.iii` |
-| 2026-12-08 | [#8979](https://github.com/google-deepmind/formal-conjectures/pull/8979) | ErdosProblems/500: `lower_bound` |
-| 2026-12-08 | [#8978](https://github.com/google-deepmind/formal-conjectures/pull/8978) | ErdosProblems/1189: `variants.sun`, `parts.iv` |
-| 2026-12-08 | [#8977](https://github.com/google-deepmind/formal-conjectures/pull/8977) | ErdosProblems/762: `bounded_clique_number` |
-| 2026-12-08 | [#8976](https://github.com/google-deepmind/formal-conjectures/pull/8976) | ErdosProblems/186: `bosznay` |
-| 2026-12-08 | [#8975](https://github.com/google-deepmind/formal-conjectures/pull/8975) | ErdosProblems/887: `rosenfeld_infinite` |
-| 2026-12-08 | [#8892](https://github.com/google-deepmind/formal-conjectures/pull/8892) | ErdosProblems/97: `three_equidistant` |
-| 2026-12-08 | [#8891](https://github.com/google-deepmind/formal-conjectures/pull/8891) | ErdosProblems/285: `lb` |
-| 2026-12-08 | [#8890](https://github.com/google-deepmind/formal-conjectures/pull/8890) | ErdosProblems/384: `erdos_384` |
-| 2026-12-08 | [#8889](https://github.com/google-deepmind/formal-conjectures/pull/8889) | ErdosProblems/1100: `eq_omega` |
-| 2026-12-08 | [#8888](https://github.com/google-deepmind/formal-conjectures/pull/8888) | ErdosProblems/878: `iii_all` |
-| 2026-12-08 | [#8887](https://github.com/google-deepmind/formal-conjectures/pull/8887) | ErdosProblems/817: `bdd_power` |
-| 2026-12-08 | [#8886](https://github.com/google-deepmind/formal-conjectures/pull/8886) | ErdosProblems/792: `alon_kleitman` |
-| 2026-12-08 | [#8885](https://github.com/google-deepmind/formal-conjectures/pull/8885) | ErdosProblems/408: `pillai` |
-| 2026-12-08 | [#8884](https://github.com/google-deepmind/formal-conjectures/pull/8884) | ErdosProblems/305: `prime_lower_bound` |
-| 2026-12-08 | [#8858](https://github.com/google-deepmind/formal-conjectures/pull/8858) | ErdosProblems/611: `bollobas_erdos`, `bollobas_erdos_sharp` |
-| 2026-12-08 | [#8857](https://github.com/google-deepmind/formal-conjectures/pull/8857) | ErdosProblems/742: `plesnik_bound` |
-| 2026-12-08 | [#8856](https://github.com/google-deepmind/formal-conjectures/pull/8856) | ErdosProblems/821: `pillai` |
-| 2026-12-08 | [#8855](https://github.com/google-deepmind/formal-conjectures/pull/8855) | ErdosProblems/882: `erdos_882`, `greedy` |
-| 2026-12-08 | [#8854](https://github.com/google-deepmind/formal-conjectures/pull/8854) | ErdosProblems/556: `odd_lower_bound` |
-| 2026-12-08 | [#8853](https://github.com/google-deepmind/formal-conjectures/pull/8853) | ErdosProblems/83: `extremal` |
-| 2026-12-08 | [#8852](https://github.com/google-deepmind/formal-conjectures/pull/8852) | ErdosProblems/798: `lower_bound` |
-| 2026-12-08 | [#8851](https://github.com/google-deepmind/formal-conjectures/pull/8851) | ErdosProblems/743: `bollobas` |
-| 2026-12-08 | [#8850](https://github.com/google-deepmind/formal-conjectures/pull/8850) | ErdosProblems/683: `sylvester_schur` |
-| 2026-12-08 | [#8849](https://github.com/google-deepmind/formal-conjectures/pull/8849) | ErdosProblems/823: `totient` |
-| 2026-12-08 | [#8845](https://github.com/google-deepmind/formal-conjectures/pull/8845) | Wikipedia/LinearArboricityConjecture: `cubic` |
-| 2026-12-08 | [#8844](https://github.com/google-deepmind/formal-conjectures/pull/8844) | ErdosProblems/454: `two_le_limsup` |
-| 2026-12-08 | [#8843](https://github.com/google-deepmind/formal-conjectures/pull/8843) | ErdosProblems/651: `nonempty_cardSet`, `antitone` |
-| 2026-12-08 | [#8842](https://github.com/google-deepmind/formal-conjectures/pull/8842) | ErdosProblems/120: `finite_set` |
-| 2026-12-08 | [#8841](https://github.com/google-deepmind/formal-conjectures/pull/8841) | ErdosProblems/189: `square` |
-| 2026-12-08 | [#8838](https://github.com/google-deepmind/formal-conjectures/pull/8838) | ErdosProblems/775: `moon_moser` |
-| 2026-12-08 | [#8837](https://github.com/google-deepmind/formal-conjectures/pull/8837) | ErdosProblems/1022: `lovasz` |
-| 2026-12-08 | [#8836](https://github.com/google-deepmind/formal-conjectures/pull/8836) | ErdosProblems/1028: `lower_bound`, `upper_bound`, `erdos_spencer` |
-| 2026-12-08 | [#8834](https://github.com/google-deepmind/formal-conjectures/pull/8834) | ErdosProblems/185: `moser` |
-| 2026-12-08 | [#8833](https://github.com/google-deepmind/formal-conjectures/pull/8833) | ErdosProblems/761: `parts_ii_imp_i` |
-| 2026-12-08 | [#8832](https://github.com/google-deepmind/formal-conjectures/pull/8832) | WrittenOnTheWallII/GraphConjecture18: `conjecture18` |
-| 2026-12-08 | [#8830](https://github.com/google-deepmind/formal-conjectures/pull/8830) | ErdosProblems/1010: `rademacher` |
-| 2026-12-08 | [#8829](https://github.com/google-deepmind/formal-conjectures/pull/8829) | ErdosProblems/1098: `center_finiteIndex` |
-| 2026-12-08 | [#8827](https://github.com/google-deepmind/formal-conjectures/pull/8827) | Wikipedia/PierceBirkhoff: `pierce_birkhoff_conjecture_dim_one` |
-| 2026-12-08 | [#8826](https://github.com/google-deepmind/formal-conjectures/pull/8826) | Wikipedia/BergeFulkersonConjecture: `petersen` |
-| 2026-12-08 | [#8820](https://github.com/google-deepmind/formal-conjectures/pull/8820) | ErdosProblems/1186: `van_der_waerden`, `probabilistic` |
-| 2026-12-08 | [#8819](https://github.com/google-deepmind/formal-conjectures/pull/8819) | WrittenOnTheWallII/GraphConjecture17: `conjecture17` |
-| 2026-12-08 | [#8818](https://github.com/google-deepmind/formal-conjectures/pull/8818) | WrittenOnTheWallII/GraphConjecture5: `conjecture5` |
-| 2026-12-08 | [#8815](https://github.com/google-deepmind/formal-conjectures/pull/8815) | Arxiv/2602.05192: `four_2`, `four_3` |
-| 2026-12-08 | [#8814](https://github.com/google-deepmind/formal-conjectures/pull/8814) | Wikipedia/GyarfasSumnerConjecture: `gyarfas_sumner_conjecture.variants.path` |
-| 2026-12-08 | [#8813](https://github.com/google-deepmind/formal-conjectures/pull/8813) | Paper/BurningNumberConjecture: `burning_number_conjecture.variants.path` |
-| 2026-12-08 | [#8812](https://github.com/google-deepmind/formal-conjectures/pull/8812) | Wikipedia/TotalColoringConjecture: `complete_graph` |
-| 2026-12-08 | [#8811](https://github.com/google-deepmind/formal-conjectures/pull/8811) | Wikipedia/ButsonHadamardMatrix: `butson_prime_divisibility` |
-| 2026-12-08 | [#8810](https://github.com/google-deepmind/formal-conjectures/pull/8810) | Wikipedia/AlonSaksSeymourConjecture: `graham_pollak` |
-| 2026-12-08 | [#8809](https://github.com/google-deepmind/formal-conjectures/pull/8809) | feat(Wikipedia/LeinsterGroup): link Lean proofs of abelian, nonabelian, and dihedral theorems |
-| 2026-12-08 | [#8803](https://github.com/google-deepmind/formal-conjectures/pull/8803) | GreensOpenProblems/24: `upper_HL`, `lower_HL` |
-| 2026-12-08 | [#8802](https://github.com/google-deepmind/formal-conjectures/pull/8802) | Paper/CasasAlvero: `prime_power`, `double_prime_power` |
-| 2026-12-08 | [#8801](https://github.com/google-deepmind/formal-conjectures/pull/8801) | Wikipedia/NoetherProblem: `noether_problem.variants.two`, `three` |
-| 2026-12-08 | [#8799](https://github.com/google-deepmind/formal-conjectures/pull/8799) | ErdosProblems/767: `czipszer`, `posa` |
-| 2026-12-08 | [#8798](https://github.com/google-deepmind/formal-conjectures/pull/8798) | ErdosProblems/650: `erdos_suranyi` |
-| 2026-12-08 | [#8797](https://github.com/google-deepmind/formal-conjectures/pull/8797) | ErdosProblems/507: `upper_trivial`, `lower_erdos` |
-| 2026-12-08 | [#8796](https://github.com/google-deepmind/formal-conjectures/pull/8796) | Wikipedia/PompeiuProblem: `ball_not_hasPompeiuProperty` |
-| 2026-12-08 | [#8795](https://github.com/google-deepmind/formal-conjectures/pull/8795) | Arxiv/0805.3777: `isMaxRank_le_two_mul_isGenericRank` |
-| 2026-12-08 | [#8794](https://github.com/google-deepmind/formal-conjectures/pull/8794) | GreensOpenProblems/100: `sofic_isHyperlinear`, `residuallyFinite_isSofic` |
-| 2026-12-08 | [#8786](https://github.com/google-deepmind/formal-conjectures/pull/8786) | OEIS/241898: `conjecture_2` |
-| 2026-12-08 | [#8785](https://github.com/google-deepmind/formal-conjectures/pull/8785) | WrittenOnTheWallII/GraphConjecture4: `conjecture4` |
-| 2026-12-08 | [#8784](https://github.com/google-deepmind/formal-conjectures/pull/8784) | WrittenOnTheWallII/GraphConjecture13: `conjecture13` |
-| 2026-12-08 | [#8783](https://github.com/google-deepmind/formal-conjectures/pull/8783) | WrittenOnTheWallII/GraphConjecture33: `conjecture33` |
-| 2026-12-08 | [#8782](https://github.com/google-deepmind/formal-conjectures/pull/8782) | WrittenOnTheWallII/GraphConjecture25: `conjecture25` |
-| 2026-12-08 | [#8780](https://github.com/google-deepmind/formal-conjectures/pull/8780) | Wikipedia/MinimalPrime: `base_ten_minimal_primes_eq`, `base_ten_minimal_primes_card` |
-| 2026-12-08 | [#8779](https://github.com/google-deepmind/formal-conjectures/pull/8779) | Wikipedia/SmithNumber: `mcdaniel_infinitely_many_smith_numbers` |
-| 2026-12-08 | [#8778](https://github.com/google-deepmind/formal-conjectures/pull/8778) | Arxiv/2607.05349: `hasFiniteConcentration_of_hasMicroscopicWeighting`, `hasMicroscopicWeighting_iff_of_isUnit` |
-| 2026-12-08 | [#8777](https://github.com/google-deepmind/formal-conjectures/pull/8777) | ErdosProblems/264: `ko_tao_neg`, `parts.i` |
-| 2026-12-08 | [#8776](https://github.com/google-deepmind/formal-conjectures/pull/8776) | Wikipedia/PetersenColoringConjecture: `normal_five_edge_coloring` |
-| 2026-12-08 | [#8775](https://github.com/google-deepmind/formal-conjectures/pull/8775) | Arxiv/2605.12342: `rank_3_3`, `rank_4_3`, `rank_4_4` |
-| 2026-12-08 | [#8698](https://github.com/google-deepmind/formal-conjectures/pull/8698) | Wikipedia/GaussCircleProblem: `exact_form_floor` |
-| 2026-12-08 | [#8693](https://github.com/google-deepmind/formal-conjectures/pull/8693) | Wikipedia/GaussCircleProblem: `error_le` |
-| 2026-12-08 | [#8381](https://github.com/google-deepmind/formal-conjectures/pull/8381) | Wikipedia/GaussCircleProblem: `error_not_isLittleO` |
-| 2026-12-08 | [#8368](https://github.com/google-deepmind/formal-conjectures/pull/8368) | Wikipedia/ColossallyAbundantNumber: `encard_colossallyAbundant_maximizers_le_four`, `alaoglu_erdos_prime_or_semiprime_ratio` |
-| 2026-12-08 | [#8354](https://github.com/google-deepmind/formal-conjectures/pull/8354) | Wikipedia/DirichletDivisorProblem: `divisor_error_dirichlet`, `divisor_error_hardy` |
-| 2026-12-08 | [#8348](https://github.com/google-deepmind/formal-conjectures/pull/8348) | Wikipedia/ColossallyAbundantNumber: `infinite_colossallyAbundant` |
+| 2026-12-09 | [#9306](https://github.com/google-deepmind/formal-conjectures/pull/9306) | ErdosProblems/794: [`erdos_794.variants.frankl_furedi`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000071) |
+| 2026-12-09 | [#8781](https://github.com/google-deepmind/formal-conjectures/pull/8781) | WrittenOnTheWallII/GraphConjecture24: [`conjecture24`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051) |
+| 2026-12-08 | [#9307](https://github.com/google-deepmind/formal-conjectures/pull/9307) | GreensOpenProblems/38: [`green_38.variants.best_upper`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055) |
+| 2026-12-08 | [#9305](https://github.com/google-deepmind/formal-conjectures/pull/9305) | ErdosProblems/1079: [`erdos_1079`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000084) |
+| 2026-12-08 | [#8983](https://github.com/google-deepmind/formal-conjectures/pull/8983) | ErdosProblems/297: [`erdos_297.variants.steinerberger`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000002) |
+| 2026-12-08 | [#8982](https://github.com/google-deepmind/formal-conjectures/pull/8982) | ErdosProblems/560: [`erdos_560.variants.lower_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000084), [`erdos_560.variants.upper_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000084) |
+| 2026-12-08 | [#8981](https://github.com/google-deepmind/formal-conjectures/pull/8981) | ErdosProblems/368: [`erdos_368.variants.subpower`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000087) |
+| 2026-12-08 | [#8980](https://github.com/google-deepmind/formal-conjectures/pull/8980) | ErdosProblems/205: [`erdos_205.parts.i`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000087), [`erdos_205.parts.ii`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000087), [`erdos_205.parts.iii`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000087) |
+| 2026-12-08 | [#8979](https://github.com/google-deepmind/formal-conjectures/pull/8979) | ErdosProblems/500: [`erdos_500.variants.lower_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000071) |
+| 2026-12-08 | [#8978](https://github.com/google-deepmind/formal-conjectures/pull/8978) | ErdosProblems/1189: [`erdos_1189.parts.iv`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053), [`erdos_1189.variants.sun`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053) |
+| 2026-12-08 | [#8977](https://github.com/google-deepmind/formal-conjectures/pull/8977) | ErdosProblems/762: [`erdos_762.variants.bounded_clique_number`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052) |
+| 2026-12-08 | [#8976](https://github.com/google-deepmind/formal-conjectures/pull/8976) | ErdosProblems/186: [`erdos_186.variants.bosznay`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000051) |
+| 2026-12-08 | [#8975](https://github.com/google-deepmind/formal-conjectures/pull/8975) | ErdosProblems/887: [`erdos_887.variants.rosenfeld_infinite`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000050) |
+| 2026-12-08 | [#8892](https://github.com/google-deepmind/formal-conjectures/pull/8892) | ErdosProblems/97: [`erdos_97.variants.three_equidistant`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000088) |
+| 2026-12-08 | [#8891](https://github.com/google-deepmind/formal-conjectures/pull/8891) | ErdosProblems/285: [`erdos_285.variants.lb`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000002) |
+| 2026-12-08 | [#8890](https://github.com/google-deepmind/formal-conjectures/pull/8890) | ErdosProblems/384: [`erdos_384`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000087) |
+| 2026-12-08 | [#8889](https://github.com/google-deepmind/formal-conjectures/pull/8889) | ErdosProblems/1100: [`erdos_1100.variants.eq_omega`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000050) |
+| 2026-12-08 | [#8888](https://github.com/google-deepmind/formal-conjectures/pull/8888) | ErdosProblems/878: [`erdos_878.parts.iii_all`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000050) |
+| 2026-12-08 | [#8887](https://github.com/google-deepmind/formal-conjectures/pull/8887) | ErdosProblems/817: [`erdos_817.variants.bdd_power`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000051) |
+| 2026-12-08 | [#8886](https://github.com/google-deepmind/formal-conjectures/pull/8886) | ErdosProblems/792: [`erdos_792.variants.alon_kleitman`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000051) |
+| 2026-12-08 | [#8885](https://github.com/google-deepmind/formal-conjectures/pull/8885) | ErdosProblems/408: [`erdos_408.variants.pillai`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000050) |
+| 2026-12-08 | [#8884](https://github.com/google-deepmind/formal-conjectures/pull/8884) | ErdosProblems/305: [`erdos_305.variants.prime_lower_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000002) |
+| 2026-12-08 | [#8858](https://github.com/google-deepmind/formal-conjectures/pull/8858) | ErdosProblems/611: [`erdos_611.variants.bollobas_erdos`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000071), [`erdos_611.variants.bollobas_erdos_sharp`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000071) |
+| 2026-12-08 | [#8857](https://github.com/google-deepmind/formal-conjectures/pull/8857) | ErdosProblems/742: [`plesnik_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000084) |
+| 2026-12-08 | [#8856](https://github.com/google-deepmind/formal-conjectures/pull/8856) | ErdosProblems/821: [`erdos_821.variants.pillai`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000050) |
+| 2026-12-08 | [#8855](https://github.com/google-deepmind/formal-conjectures/pull/8855) | ErdosProblems/882: [`erdos_882`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000051), [`erdos_882.variants.greedy`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000051) |
+| 2026-12-08 | [#8854](https://github.com/google-deepmind/formal-conjectures/pull/8854) | ErdosProblems/556: [`erdos_556.variants.odd_lower_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055) |
+| 2026-12-08 | [#8853](https://github.com/google-deepmind/formal-conjectures/pull/8853) | ErdosProblems/83: [`erdos_83.variants.extremal`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000071) |
+| 2026-12-08 | [#8852](https://github.com/google-deepmind/formal-conjectures/pull/8852) | ErdosProblems/798: [`erdos_798.variants.lower_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000054) |
+| 2026-12-08 | [#8851](https://github.com/google-deepmind/formal-conjectures/pull/8851) | ErdosProblems/743: [`erdos_743.variants.bollobas`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000052) |
+| 2026-12-08 | [#8850](https://github.com/google-deepmind/formal-conjectures/pull/8850) | ErdosProblems/683: [`erdos_683.variant.sylvester_schur`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000087) |
+| 2026-12-08 | [#8849](https://github.com/google-deepmind/formal-conjectures/pull/8849) | ErdosProblems/823: [`erdos_823.variants.totient`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000050) |
+| 2026-12-08 | [#8845](https://github.com/google-deepmind/formal-conjectures/pull/8845) | Wikipedia/LinearArboricityConjecture: [`linear_arboricity_conjecture.variants.cubic`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000052) |
+| 2026-12-08 | [#8844](https://github.com/google-deepmind/formal-conjectures/pull/8844) | ErdosProblems/454: [`erdos_454.variants.two_le_limsup`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000087) |
+| 2026-12-08 | [#8843](https://github.com/google-deepmind/formal-conjectures/pull/8843) | ErdosProblems/651: [`nonempty_cardSet`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000088), [`erdos_651.variants.antitone`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000088) |
+| 2026-12-08 | [#8842](https://github.com/google-deepmind/formal-conjectures/pull/8842) | ErdosProblems/120: [`erdos_120.variants.finite_set`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053) |
+| 2026-12-08 | [#8841](https://github.com/google-deepmind/formal-conjectures/pull/8841) | ErdosProblems/189: [`erdos_189.variants.square`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000088) |
+| 2026-12-08 | [#8838](https://github.com/google-deepmind/formal-conjectures/pull/8838) | ErdosProblems/775: [`erdos_775.variants.moon_moser`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000071) |
+| 2026-12-08 | [#8837](https://github.com/google-deepmind/formal-conjectures/pull/8837) | ErdosProblems/1022: [`erdos_1022.variants.lovasz`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000071) |
+| 2026-12-08 | [#8836](https://github.com/google-deepmind/formal-conjectures/pull/8836) | ErdosProblems/1028: [`erdos_1028.variants.lower_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055), [`erdos_1028.variants.upper_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055), [`erdos_1028.variants.erdos_spencer`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055) |
+| 2026-12-08 | [#8834](https://github.com/google-deepmind/formal-conjectures/pull/8834) | ErdosProblems/185: [`erdos_185.variants.moser`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053) |
+| 2026-12-08 | [#8833](https://github.com/google-deepmind/formal-conjectures/pull/8833) | ErdosProblems/761: [`erdos_761.variants.parts_ii_imp_i`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052) |
+| 2026-12-08 | [#8832](https://github.com/google-deepmind/formal-conjectures/pull/8832) | WrittenOnTheWallII/GraphConjecture18: [`conjecture18`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051) |
+| 2026-12-08 | [#8830](https://github.com/google-deepmind/formal-conjectures/pull/8830) | ErdosProblems/1010: [`erdos_1010.variants.rademacher`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000084) |
+| 2026-12-08 | [#8829](https://github.com/google-deepmind/formal-conjectures/pull/8829) | ErdosProblems/1098: [`erdos_1098.variants.center_finiteIndex`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054) |
+| 2026-12-08 | [#8827](https://github.com/google-deepmind/formal-conjectures/pull/8827) | Wikipedia/PierceBirkhoff: [`pierce_birkhoff_conjecture_dim_one`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085) |
+| 2026-12-08 | [#8826](https://github.com/google-deepmind/formal-conjectures/pull/8826) | Wikipedia/BergeFulkersonConjecture: [`berge_fulkerson_conjecture.variants.petersen`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000052) |
+| 2026-12-08 | [#8820](https://github.com/google-deepmind/formal-conjectures/pull/8820) | ErdosProblems/1186: [`erdos_1186.variants.van_der_waerden`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055), [`erdos_1186.variants.probabilistic`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055) |
+| 2026-12-08 | [#8819](https://github.com/google-deepmind/formal-conjectures/pull/8819) | WrittenOnTheWallII/GraphConjecture17: [`conjecture17`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051) |
+| 2026-12-08 | [#8818](https://github.com/google-deepmind/formal-conjectures/pull/8818) | WrittenOnTheWallII/GraphConjecture5: [`conjecture5`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051) |
+| 2026-12-08 | [#8815](https://github.com/google-deepmind/formal-conjectures/pull/8815) | Arxiv/2602.05192: [`four_2`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085), [`four_3`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085) |
+| 2026-12-08 | [#8814](https://github.com/google-deepmind/formal-conjectures/pull/8814) | Wikipedia/GyarfasSumnerConjecture: [`gyarfas_sumner_conjecture.variants.path`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052) |
+| 2026-12-08 | [#8813](https://github.com/google-deepmind/formal-conjectures/pull/8813) | Paper/BurningNumberConjecture: [`burning_number_conjecture.variants.path`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055) |
+| 2026-12-08 | [#8812](https://github.com/google-deepmind/formal-conjectures/pull/8812) | Wikipedia/TotalColoringConjecture: [`total_coloring_conjecture.variants.complete_graph`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000052) |
+| 2026-12-08 | [#8811](https://github.com/google-deepmind/formal-conjectures/pull/8811) | Wikipedia/ButsonHadamardMatrix: [`butson_prime_divisibility`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000053) |
+| 2026-12-08 | [#8810](https://github.com/google-deepmind/formal-conjectures/pull/8810) | Wikipedia/AlonSaksSeymourConjecture: [`alon_saks_seymour_conjecture.variants.graham_pollak`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000052) |
+| 2026-12-08 | [#8809](https://github.com/google-deepmind/formal-conjectures/pull/8809) | Wikipedia/LeinsterGroup: [`abelian_is_leinster_iff_cyclic_perfect`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054), [`exists_nonabelian_leinster_group`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054), [`dihedral_is_leinster_iff_odd_perfect`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054) |
+| 2026-12-08 | [#8803](https://github.com/google-deepmind/formal-conjectures/pull/8803) | GreensOpenProblems/24: [`upper_HL`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085), [`lower_HL`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085) |
+| 2026-12-08 | [#8802](https://github.com/google-deepmind/formal-conjectures/pull/8802) | Paper/CasasAlvero: [`casas_alvero.prime_power`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085), [`casas_alvero.double_prime_power`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085) |
+| 2026-12-08 | [#8801](https://github.com/google-deepmind/formal-conjectures/pull/8801) | Wikipedia/NoetherProblem: [`noether_problem.variants.two`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054), [`noether_problem.variants.three`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054) |
+| 2026-12-08 | [#8799](https://github.com/google-deepmind/formal-conjectures/pull/8799) | ErdosProblems/767: [`erdos_767.variants.czipszer`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055), [`erdos_767.variants.posa`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055) |
+| 2026-12-08 | [#8798](https://github.com/google-deepmind/formal-conjectures/pull/8798) | ErdosProblems/650: [`erdos_650.variants.erdos_suranyi`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000087) |
+| 2026-12-08 | [#8797](https://github.com/google-deepmind/formal-conjectures/pull/8797) | ErdosProblems/507: [`erdos_507.variants.upper_trivial`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000088), [`erdos_507.variants.lower_erdos`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000088) |
+| 2026-12-08 | [#8796](https://github.com/google-deepmind/formal-conjectures/pull/8796) | Wikipedia/PompeiuProblem: [`ball_not_hasPompeiuProperty`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000053) |
+| 2026-12-08 | [#8795](https://github.com/google-deepmind/formal-conjectures/pull/8795) | Arxiv/0805.3777: [`isMaxRank_le_two_mul_isGenericRank`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000053) |
+| 2026-12-08 | [#8794](https://github.com/google-deepmind/formal-conjectures/pull/8794) | GreensOpenProblems/100: [`green_100.variants.sofic_isHyperlinear`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054), [`green_100.variants.residuallyFinite_isSofic`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054) |
+| 2026-12-08 | [#8786](https://github.com/google-deepmind/formal-conjectures/pull/8786) | OEIS/241898: [`conjecture_2`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053) |
+| 2026-12-08 | [#8785](https://github.com/google-deepmind/formal-conjectures/pull/8785) | WrittenOnTheWallII/GraphConjecture4: [`conjecture4`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051) |
+| 2026-12-08 | [#8784](https://github.com/google-deepmind/formal-conjectures/pull/8784) | WrittenOnTheWallII/GraphConjecture13: [`conjecture13`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051) |
+| 2026-12-08 | [#8783](https://github.com/google-deepmind/formal-conjectures/pull/8783) | WrittenOnTheWallII/GraphConjecture33: [`conjecture33`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051) |
+| 2026-12-08 | [#8782](https://github.com/google-deepmind/formal-conjectures/pull/8782) | WrittenOnTheWallII/GraphConjecture25: [`conjecture25`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051) |
+| 2026-12-08 | [#8780](https://github.com/google-deepmind/formal-conjectures/pull/8780) | Wikipedia/MinimalPrime: [`base_ten_minimal_primes_card`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053), [`base_ten_minimal_primes_eq`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053) |
+| 2026-12-08 | [#8779](https://github.com/google-deepmind/formal-conjectures/pull/8779) | Wikipedia/SmithNumber: [`mcdaniel_infinitely_many_smith_numbers`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000053) |
+| 2026-12-08 | [#8778](https://github.com/google-deepmind/formal-conjectures/pull/8778) | Arxiv/2607.05349: [`hasFiniteConcentration_of_hasMicroscopicWeighting`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085), [`hasMicroscopicWeighting_iff_of_isUnit`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000085) |
+| 2026-12-08 | [#8777](https://github.com/google-deepmind/formal-conjectures/pull/8777) | ErdosProblems/264: [`erdos_264.parts.i`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000002), [`erdos_264.variants.ko_tao_neg`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000002) |
+| 2026-12-08 | [#8776](https://github.com/google-deepmind/formal-conjectures/pull/8776) | Wikipedia/PetersenColoringConjecture: [`petersen_coloring_conjecture.variants.normal_five_edge_coloring`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000052) |
+| 2026-12-08 | [#8775](https://github.com/google-deepmind/formal-conjectures/pull/8775) | Arxiv/2605.12342: [`conjecture_1.variants.rank_3_3`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054), [`conjecture_1.variants.rank_4_3`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054), [`conjecture_1.variants.rank_4_4`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000054) |
+| 2026-12-08 | [#8698](https://github.com/google-deepmind/formal-conjectures/pull/8698) | Wikipedia/GaussCircleProblem: [`exact_form_floor`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072) |
+| 2026-12-08 | [#8693](https://github.com/google-deepmind/formal-conjectures/pull/8693) | Wikipedia/GaussCircleProblem: [`error_le`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072) |
+| 2026-12-08 | [#8381](https://github.com/google-deepmind/formal-conjectures/pull/8381) | Wikipedia/GaussCircleProblem: [`error_not_isLittleO`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072) |
+| 2026-12-08 | [#8368](https://github.com/google-deepmind/formal-conjectures/pull/8368) | Wikipedia/ColossallyAbundantNumber: [`alaoglu_erdos_prime_or_semiprime_ratio`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000056), [`encard_colossallyAbundant_maximizers_le_four`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000056) |
+| 2026-12-08 | [#8354](https://github.com/google-deepmind/formal-conjectures/pull/8354) | Wikipedia/DirichletDivisorProblem: [`divisor_error_dirichlet`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072), [`divisor_error_hardy`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072) |
+| 2026-12-08 | [#8348](https://github.com/google-deepmind/formal-conjectures/pull/8348) | Wikipedia/ColossallyAbundantNumber: [`infinite_colossallyAbundant`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000056) |
 
 </details>
 
