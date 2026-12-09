@@ -99,6 +99,110 @@ def pr_theorems(repo, number, title):
     return theorems_from_title(title), "title"
 
 
+# ---- counting theorems and lemmas in accepted proof code --------------------
+
+DECL_RE = re.compile(r"^[ \t]*(?:@\[[^\]\n]*\][ \t]*)?(?:(?:private|protected|noncomputable|nonrec|scoped)[ \t]+)*"
+                     r"(?:theorem|lemma)[ \t]+\S", re.M)
+IMPORT_RE = re.compile(r"^(?:public[ \t]+)?import[ \t]+([\w.«»']+)", re.M)
+SKIP_ROOTS = {"Mathlib", "Std", "Lean", "Init", "Batteries", "Aesop", "Qq", "Plausible",
+              "ProofWidgets", "LeanSearchClient", "ImportGraph", "Lake", "FormalConjectures"}
+BLOB_RE = re.compile(r"^https://github\.com/([^/]+)/([^/]+)/blob/([0-9a-f]{7,40})/([^#?]+)")
+PALOMAR_RE = re.compile(r"palomar-registry\.org/entry(?:\.html)?\?id=([A-Z0-9-]+)")
+
+
+def strip_comments(text):
+    out, depth, i = [], 0, 0
+    while i < len(text):
+        if text.startswith("/-", i):
+            depth, i = depth + 1, i + 2
+        elif depth and text.startswith("-/", i):
+            depth, i = depth - 1, i + 2
+        elif depth:
+            out.append("\n" if text[i] == "\n" else ""); i += 1
+        elif text.startswith("--", i):
+            j = text.find("\n", i); i = len(text) if j < 0 else j
+        else:
+            out.append(text[i]); i += 1
+    return "".join(out)
+
+
+def count_decls(text):
+    return len(DECL_RE.findall(strip_comments(text)))
+
+
+_http_cache = {}
+
+
+def http_text(url):
+    if url not in _http_cache:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": "profile-upstream-tracker"})
+            with urllib.request.urlopen(req, timeout=60) as r:
+                _http_cache[url] = r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code != 404:
+                raise
+            _http_cache[url] = None
+    return _http_cache[url]
+
+
+def crawl(repo, commit, path, seen):
+    """Count theorem/lemma declarations in `path` and every module it imports from
+    the same repo at the same commit. `seen` maps (repo, path) -> count, so a file
+    shared by several proofs is counted once."""
+    todo = [path]
+    while todo:
+        p = todo.pop()
+        if (repo, p) in seen:
+            continue
+        text = http_text(f"https://raw.githubusercontent.com/{repo}/{commit}/{p}")
+        if text is None:
+            seen[(repo, p)] = 0
+            continue
+        seen[(repo, p)] = count_decls(text)
+        for mod in IMPORT_RE.findall(text):
+            if mod.split(".")[0] not in SKIP_ROOTS:
+                todo.append(mod.replace("«", "").replace("»", "").replace(".", "/") + ".lean")
+
+
+def proof_source(url):
+    """(repo, commit, path) of the user's own proof behind a formal_proof link, or None."""
+    m = BLOB_RE.match(url)
+    if m and m.group(1).lower() == USER.lower():
+        return f"{m.group(1)}/{m.group(2)}", m.group(3), m.group(4)
+    m = PALOMAR_RE.search(url)
+    if m:
+        raw = http_text(f"https://data.palomar-registry.org/entries/{m.group(1)}-v1.json")
+        if raw:
+            j = json.loads(raw)
+            commit = j["source"]["commit"]
+            repo = next((r["source_repository"] for r in j["preservation"]["repositories"]
+                         if r["commit"] == commit), None)
+            if repo and repo.split("/")[0].lower() == USER.lower():
+                return repo, commit, j["formalization"]["solution_path"]
+    return None
+
+
+def decls_added_in_pr(repo, number):
+    """theorem/lemma declarations a PR adds to .lean files (added lines only;
+    a new file whose diff is too large to show is read whole)."""
+    n, page = 0, 1
+    while True:
+        files = get(f"/repos/{repo}/pulls/{number}/files", {"per_page": 100, "page": page})
+        for f in files:
+            if not f["filename"].endswith(".lean"):
+                continue
+            if f.get("patch") is not None:
+                added = "\n".join(l[1:] for l in f["patch"].splitlines()
+                                   if l.startswith("+") and not l.startswith("+++"))
+                n += count_decls(added)
+            elif f["status"] == "added":
+                n += count_decls(http_text(f["raw_url"]) or "")
+        if len(files) < 100:
+            return n
+        page += 1
+
+
 def md_escape(s):
     return s.replace("|", "\\|").replace("<", "&lt;")
 
@@ -108,8 +212,10 @@ def render(data, now):
     tm = sum(len(d["merged"]) for d in data["repos"].values())
     to = sum(len(d["open"]) for d in data["repos"].values())
     tt = sum(len(p["theorems"]) for d in data["repos"].values() for p in d["merged"])
-    lines.append(f"**{tm} pull requests accepted upstream · {tt} theorems with linked proofs · "
-                 f"{to} open** <sub>(updated {now:%Y-%m-%d})</sub>")
+    tl = sum(d.get("decls", 0) for d in data["repos"].values())
+    lines.append(f"**{tm} pull requests accepted upstream · {tt} problem statements proved · "
+                 f"{tl:,} theorems and lemmas in the accepted proofs · {to} open** "
+                 f"<sub>(updated {now:%Y-%m-%d})</sub>")
     lines.append("")
     for repo, d in data["repos"].items():
         if not d["merged"] and not d["open"]:
@@ -118,8 +224,9 @@ def render(data, now):
         lines.append("")
         if d["merged"]:
             lines.append(f"<details><summary><b>{len(d['merged'])} accepted</b>"
-                         + (f" · {sum(len(p['theorems']) for p in d['merged'])} theorems"
+                         + (f" · {sum(len(p['theorems']) for p in d['merged'])} statements proved"
                             if any(p["theorems"] for p in d["merged"]) else "")
+                         + (f" · {d['decls']:,} theorems and lemmas" if d.get("decls") else "")
                          + "</summary>\n")
             lines.append("| Merged | PR | What landed |")
             lines.append("|---|---|---|")
@@ -158,9 +265,22 @@ def collect():
                 m = AREA_RE.match(it["title"])
                 p["area"] = m.group(1) if m else None
             d[state].append(p)
-    for d in data["repos"].values():
-        for k in d:
+    for repo, d in data["repos"].items():
+        for k in ("merged", "open"):
             d[k].sort(key=lambda p: (p["date"], p["number"]), reverse=True)
+        if repo == "google-deepmind/formal-conjectures":
+            # proofs live outside the PR: follow each formal_proof link to the user's own
+            # proof file and every module it imports; count each file once
+            seen = {}
+            for p in d["merged"]:
+                for _, url in p["theorems"]:
+                    src = url and proof_source(url)
+                    if src:
+                        crawl(*src, seen)
+            d["decls"] = sum(seen.values())
+            d["proof_files"] = sum(1 for v in seen.values() if v)
+        else:
+            d["decls"] = sum(decls_added_in_pr(repo, p["number"]) for p in d["merged"])
     order = list(KNOWN) + sorted(r for r in data["repos"] if r not in KNOWN)
     data["repos"] = {r: data["repos"][r] for r in order if r in data["repos"]}
     return data
@@ -212,7 +332,26 @@ def self_test():
             continue
         raise AssertionError("splice accepted bad README: " + bad)
     assert splice(f"a\n{BEGIN}\nold\n{END}\nb", "NEW") == "a\nNEW\nb"
-    print("self-test PASS (3/3 planted theorems found, 2 decoys rejected, marker guard red on 3/3)")
+    # declaration counter: 4 real declarations; commented-out, docstring and
+    # non-theorem lines must not count
+    lean = "\n".join([
+        "theorem a : True := trivial",
+        "@[simp] lemma b : True := trivial",
+        "private theorem c.d (n : ℕ) : n = n := rfl",
+        "  protected nonrec theorem e : True := trivial",
+        "-- theorem commented_out : True := trivial",
+        "/-- doc mentioning",
+        "theorem in_docstring : True -/",
+        "/- outer /- nested -/ still comment",
+        "lemma in_nested_block : True -/",
+        "def theorem_like : Nat := 1",
+        "example : True := trivial",
+    ])
+    assert count_decls(lean) == 4, count_decls(lean)
+    assert IMPORT_RE.findall("public import Foo.Bar\nimport Mathlib.X\n-- x") == ["Foo.Bar", "Mathlib.X"]
+    assert proof_source("https://github.com/someoneelse/r/blob/abcdef1/X.lean#L4") is None
+    assert proof_source(f"https://github.com/{USER}/r/blob/abcdef1/A/X.lean#L4") == (f"{USER}/r", "abcdef1", "A/X.lean")
+    print("self-test PASS (3/3 planted theorems found, 2 decoys rejected, marker guard red on 3/3, 4/4 declarations counted, 5 decoys skipped)")
 
 
 def main():
