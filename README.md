@@ -5,14 +5,18 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 <!-- UPSTREAM-TRACKER:BEGIN -->
 
-**89 pull requests accepted upstream · 109 problem statements proved · 2,450 theorems and lemmas in the accepted proofs · 49 open** <sub>(updated 2026-12-09)</sub>
+**93 pull requests accepted upstream · 116 problem statements proved · 2,031 theorems and lemmas in the accepted proofs · 46 open** <sub>(updated 2026-12-09)</sub>
 
 #### Google DeepMind · formal-conjectures
 
-<details><summary><b>83 accepted</b> · 109 statements proved · 2,034 theorems and lemmas</summary>
+<details><summary><b>87 accepted</b> · 116 statements proved · 1,615 theorems and lemmas</summary>
 
 | Merged | PR | What landed |
 |---|---|---|
+| 2026-12-09 | [#9657](https://github.com/google-deepmind/formal-conjectures/pull/9657) | Paper/UnitaryOrbitAmplification: [`unitary_orbit_amplification.variants.selfAdjoint`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000053) |
+| 2026-12-09 | [#9656](https://github.com/google-deepmind/formal-conjectures/pull/9656) | ErdosProblems/739: [`erdos_739.variants.aleph_zero`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052) |
+| 2026-12-09 | [#9655](https://github.com/google-deepmind/formal-conjectures/pull/9655) | ErdosProblems/627: [`erdos_627.variants.theta`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052), [`erdos_627.variants.lower`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052), [`erdos_627.variants.upper`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052), [`erdos_627.variants.limit_bounds`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052) |
+| 2026-12-09 | [#9654](https://github.com/google-deepmind/formal-conjectures/pull/9654) | GreensOpenProblems/31: [`green_31.variants.upper_li69`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000051) |
 | 2026-12-09 | [#9306](https://github.com/google-deepmind/formal-conjectures/pull/9306) | ErdosProblems/794: [`erdos_794.variants.frankl_furedi`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000071) |
 | 2026-12-09 | [#8781](https://github.com/google-deepmind/formal-conjectures/pull/8781) | WrittenOnTheWallII/GraphConjecture24: [`conjecture24`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051) |
 | 2026-12-08 | [#9307](https://github.com/google-deepmind/formal-conjectures/pull/9307) | GreensOpenProblems/38: [`green_38.variants.best_upper`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055) |
@@ -99,8 +103,9 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 </details>
 
-<details><summary><b>45 open</b></summary>
+<details><summary><b>42 open</b></summary>
 
+- [#9937](https://github.com/google-deepmind/formal-conjectures/pull/9937) feat(Wikipedia/ArtinPrimitiveRootsConjecture): link Palomar-verified Lean proofs of all 4 `conditional_artin_primitive_roots` theorems
 - [#9677](https://github.com/google-deepmind/formal-conjectures/pull/9677) feat(Wikipedia/KeithNumber): link Palomar-verified Lean proof of `klazar_luca_keith_counting_bound`
 - [#9676](https://github.com/google-deepmind/formal-conjectures/pull/9676) feat(GreensOpenProblems/43): link Palomar-verified Lean proof of `general_exponent_lt_half`
 - [#9675](https://github.com/google-deepmind/formal-conjectures/pull/9675) feat(ErdosProblems/1109): link Palomar-verified Lean proofs of `erdos_sarkozy_lower` and `erdos_sarkozy_upper`
@@ -121,10 +126,6 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 - [#9660](https://github.com/google-deepmind/formal-conjectures/pull/9660) feat(ErdosProblems/588): link Palomar-verified Lean proofs of `sylvester`, `three_lower`, `three_not_isLittleO`
 - [#9659](https://github.com/google-deepmind/formal-conjectures/pull/9659) feat(ErdosProblems/211): link Palomar-verified Lean proof of `sharpness`
 - [#9658](https://github.com/google-deepmind/formal-conjectures/pull/9658) feat(ErdosProblems/210): link Palomar-verified Lean proof of `even_upper_bound`
-- [#9657](https://github.com/google-deepmind/formal-conjectures/pull/9657) feat(Paper/UnitaryOrbitAmplification): link Palomar-verified Lean proof of `selfAdjoint`
-- [#9656](https://github.com/google-deepmind/formal-conjectures/pull/9656) feat(ErdosProblems/739): link Palomar-verified Lean proof of `aleph_zero`
-- [#9655](https://github.com/google-deepmind/formal-conjectures/pull/9655) feat(ErdosProblems/627): link Palomar-verified Lean proofs of 4 variants
-- [#9654](https://github.com/google-deepmind/formal-conjectures/pull/9654) feat(GreensOpenProblems/31): link Palomar-verified Lean proof of `upper_li69`
 - [#8974](https://github.com/google-deepmind/formal-conjectures/pull/8974) feat(ErdosProblems/533): link Lean proof of `delta_four_eq_zero`
 - [#8883](https://github.com/google-deepmind/formal-conjectures/pull/8883) feat(ErdosProblems/133): link Lean proof of `lower_bound`
 - [#8835](https://github.com/google-deepmind/formal-conjectures/pull/8835) feat(ErdosProblems/668): link Lean proofs of `four_points` and `parts.ii`
