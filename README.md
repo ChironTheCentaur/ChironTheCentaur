@@ -5,7 +5,7 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 **[Lean theorem index](https://chironthecentaur.github.io/lean-index/)**: search every public theorem and lemma across my Lean repositories, each linked to its line.
 
-**[Erdős problems map](https://chironthecentaur.github.io/erdos-map/)**: every Erdős problem in formal-conjectures, coloured by the status of its Lean proofs.
+**[Erdős problems map](https://chironthecentaur.github.io/erdos-map/)**: every Erdős problem in formal-conjectures, colored by the status of its Lean proofs.
 
 <!-- UPSTREAM-TRACKER:BEGIN -->
 
