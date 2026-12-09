@@ -3,6 +3,8 @@
 <sub>Pull requests to formal-conjecture and formal-proof projects, refreshed daily by a GitHub Action.
 A theorem is listed when an accepted pull request adds a `formal_proof` link to it.</sub>
 
+**[Erdős problems map](https://chironthecentaur.github.io/erdos-map/)**: every Erdős problem in formal-conjectures, coloured by the status of its Lean proofs.
+
 <!-- UPSTREAM-TRACKER:BEGIN -->
 
 **93 pull requests accepted upstream · 116 problem statements proved · 2,031 theorems and lemmas in the accepted proofs · 46 open** <sub>(updated 2026-12-09)</sub>
