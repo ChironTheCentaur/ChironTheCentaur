@@ -15,6 +15,11 @@ import argparse, json, os, re, sys, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 USER = "ChironTheCentaur"
+# How the user's own copyright lines name them. A file whose header carries a
+# copyright line naming anyone else (other than the Formal Conjectures Authors,
+# whose statements the user's proof files copy verbatim), or an "Origin:" pointing
+# at someone else's repository, is third-party code and is not counted.
+OWN_NAMES = ("Skyler Niedzielski", USER, "The Formal Conjectures Authors")
 # Display names and order for known repos; any other upstream repo is shown
 # after these, under its own owner/name.
 KNOWN = {
@@ -126,6 +131,18 @@ def strip_comments(text):
     return "".join(out)
 
 
+COPYRIGHT_RE = re.compile(r"Copyright[^\n]*")
+ORIGIN_RE = re.compile(r"Origin:[^\n]*?https://github\.com/([^/\s]+)/")
+
+
+def third_party(text):
+    head = "\n".join(text.splitlines()[:40])
+    for line in COPYRIGHT_RE.findall(head):
+        if not any(n.lower() in line.lower() for n in OWN_NAMES):
+            return True
+    return any(o.lower() != USER.lower() for o in ORIGIN_RE.findall(head))
+
+
 def count_decls(text):
     return len(DECL_RE.findall(strip_comments(text)))
 
@@ -159,7 +176,7 @@ def crawl(repo, commit, path, seen):
         if text is None:
             seen[(repo, p)] = 0
             continue
-        seen[(repo, p)] = count_decls(text)
+        seen[(repo, p)] = 0 if third_party(text) else count_decls(text)
         for mod in IMPORT_RE.findall(text):
             if mod.split(".")[0] not in SKIP_ROOTS:
                 todo.append(mod.replace("«", "").replace("»", "").replace(".", "/") + ".lean")
@@ -350,8 +367,17 @@ def self_test():
     assert count_decls(lean) == 4, count_decls(lean)
     assert IMPORT_RE.findall("public import Foo.Bar\nimport Mathlib.X\n-- x") == ["Foo.Bar", "Mathlib.X"]
     assert proof_source("https://github.com/someoneelse/r/blob/abcdef1/X.lean#L4") is None
+    # authorship filter: own, own+FC statement copy and no header are kept;
+    # other copyright holders and an Origin elsewhere are dropped
+    assert not third_party("/-\nCopyright 2026 Skyler Niedzielski.\n-/\ntheorem a : True := trivial")
+    assert not third_party("/-\nCopyright 2025-2026 The Formal Conjectures Authors.\nCopyright 2026 Skyler Niedzielski.\n-/")
+    assert not third_party("module\ntheorem a : True := trivial")
+    assert not third_party(f"/-\nOrigin: https://github.com/{USER}/rh-lab/x.lean\n-/")
+    assert third_party("/-\nCopyright (c) 2026 Carlo Perassi. All rights reserved.\n-/")
+    assert third_party("/-\nCopyright the PrimeNumberTheoremAnd contributors; Apache License 2.0\n-/")
+    assert third_party("/-\nOrigin: `Diaz/SXDefs.lean` in https://github.com/carlok/diaz-modulus-lean\n-/")
     assert proof_source(f"https://github.com/{USER}/r/blob/abcdef1/A/X.lean#L4") == (f"{USER}/r", "abcdef1", "A/X.lean")
-    print("self-test PASS (3/3 planted theorems found, 2 decoys rejected, marker guard red on 3/3, 4/4 declarations counted, 5 decoys skipped)")
+    print("self-test PASS (3/3 planted theorems found, 2 decoys rejected, marker guard red on 3/3, 4/4 declarations counted, 5 decoys skipped, authorship 4 kept + 3 dropped)")
 
 
 def main():
