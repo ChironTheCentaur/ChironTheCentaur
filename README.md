@@ -5,11 +5,11 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 <!-- UPSTREAM-TRACKER:BEGIN -->
 
-**89 pull requests accepted upstream · 109 theorems with linked proofs · 49 open** <sub>(updated 2026-12-09)</sub>
+**89 pull requests accepted upstream · 109 problem statements proved · 2,450 theorems and lemmas in the accepted proofs · 49 open** <sub>(updated 2026-12-09)</sub>
 
 #### Google DeepMind · formal-conjectures
 
-<details><summary><b>83 accepted</b> · 109 theorems</summary>
+<details><summary><b>83 accepted</b> · 109 statements proved · 2,034 theorems and lemmas</summary>
 
 | Merged | PR | What landed |
 |---|---|---|
@@ -151,7 +151,7 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 #### Meta FAIR · atlas-lean
 
-<details><summary><b>6 accepted</b></summary>
+<details><summary><b>6 accepted</b> · 416 theorems and lemmas</summary>
 
 | Merged | PR | What landed |
 |---|---|---|
