@@ -1,6 +1,6 @@
 ### Formal proofs contributed upstream
 
-<sub>Pull requests to formal-conjecture and formal-proof projects, refreshed every 3 days by a GitHub Action.
+<sub>Pull requests to formal-conjecture and formal-proof projects, refreshed daily by a GitHub Action.
 A theorem is listed when an accepted pull request adds a `formal_proof` link to it.</sub>
 
 **[Lean theorem index](https://chironthecentaur.github.io/lean-index/)**: search every public theorem and lemma across my Lean repositories, each linked to its line.
