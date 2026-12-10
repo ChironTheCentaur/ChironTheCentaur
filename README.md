@@ -9,19 +9,46 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 <!-- UPSTREAM-TRACKER:BEGIN -->
 
-**93 pull requests accepted upstream · 116 problem statements proved · 2,031 theorems and lemmas in the accepted proofs · 46 open** <sub>(updated 2026-12-09)</sub>
+**120 pull requests accepted upstream · 163 problem statements proved · 7,395 theorems and lemmas in the accepted proofs · 28 open** <sub>(updated 2026-12-10)</sub>
 
 #### Google DeepMind · formal-conjectures
 
-<details><summary><b>87 accepted</b> · 116 statements proved · 1,615 theorems and lemmas</summary>
+<details><summary><b>114 accepted</b> · 163 statements proved · 6,979 theorems and lemmas</summary>
 
 | Merged | PR | What landed |
 |---|---|---|
+| 2026-12-10 | [#9960](https://github.com/google-deepmind/formal-conjectures/pull/9960) | Wikipedia/UntouchableNumber: [`chen_zhao_untouchable_lower_density`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000053) |
+| 2026-12-10 | [#9937](https://github.com/google-deepmind/formal-conjectures/pull/9937) | Wikipedia/ArtinPrimitiveRootsConjecture: [`conditional_artin_primitive_roots.parts.i`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042), [`conditional_artin_primitive_roots.parts.ii`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042), [`conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042), [`conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042) |
+| 2026-12-10 | [#8800](https://github.com/google-deepmind/formal-conjectures/pull/8800) | GreensOpenProblems/87: [`green_87.variants.exists_tendsto`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000049) |
+| 2026-12-10 | [#8703](https://github.com/google-deepmind/formal-conjectures/pull/8703) | [`knapowski_turan_natural_density_false`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000025) |
+| 2026-12-10 | [#8459](https://github.com/google-deepmind/formal-conjectures/pull/8459) | Paper/RiemannHypothesisEquivalents: [`robin_criterion`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000035), [`lagarias_criterion`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000035), [`li_criterion`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000037), [`beurling_nyman_criterion`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000037), [`weil_positivity_criterion`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000037) |
+| 2026-12-10 | [#8342](https://github.com/google-deepmind/formal-conjectures/pull/8342) | Wikipedia/ChebyshevBias: [`littlewood_mod_four_sign_changes`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000025) |
+| 2026-12-09 | [#9677](https://github.com/google-deepmind/formal-conjectures/pull/9677) | Wikipedia/KeithNumber: [`klazar_luca_keith_counting_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000059) |
+| 2026-12-09 | [#9676](https://github.com/google-deepmind/formal-conjectures/pull/9676) | GreensOpenProblems/43: [`green_43.variants.general_exponent_lt_half`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000059) |
+| 2026-12-09 | [#9675](https://github.com/google-deepmind/formal-conjectures/pull/9675) | ErdosProblems/1109: [`erdos_1109.variants.erdos_sarkozy_lower`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000059), [`erdos_1109.variants.erdos_sarkozy_upper`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000059) |
+| 2026-12-09 | [#9674](https://github.com/google-deepmind/formal-conjectures/pull/9674) | ErdosProblems/785: [`erdos_785.variants.danzer`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000059), [`erdos_785.variants.chen_fang_sharp`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000059) |
+| 2026-12-09 | [#9673](https://github.com/google-deepmind/formal-conjectures/pull/9673) | ErdosProblems/1000: [`erdos_1000.variants.liminf_eq_zero`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000058), [`erdos_1000.variants.not_tendsto_zero`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000058), [`erdos_1000.variants.limsup_eq_one`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000058) |
+| 2026-12-09 | [#9672](https://github.com/google-deepmind/formal-conjectures/pull/9672) | ErdosProblems/1057: [`erdos_1057.variants.upper_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000058) |
+| 2026-12-09 | [#9671](https://github.com/google-deepmind/formal-conjectures/pull/9671) | ErdosProblems/399: [`erdos_399.variants.pollack_shapiro`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000058), [`erdos_399.variants.sum_two_squares`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000058) |
+| 2026-12-09 | [#9670](https://github.com/google-deepmind/formal-conjectures/pull/9670) | ErdosProblems/5: [`erdos_5.variants.westzynthius`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000058) |
+| 2026-12-09 | [#9669](https://github.com/google-deepmind/formal-conjectures/pull/9669) | ErdosProblems/4: [`erdos_4.variants.rankin`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000058) |
+| 2026-12-09 | [#9668](https://github.com/google-deepmind/formal-conjectures/pull/9668) | ErdosProblems/1213: [`erdos_1213.variants.hegyvari`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000057) |
+| 2026-12-09 | [#9667](https://github.com/google-deepmind/formal-conjectures/pull/9667) | ErdosProblems/1051: [`erdos_1051.variants.rapid_growth`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000057) |
+| 2026-12-09 | [#9666](https://github.com/google-deepmind/formal-conjectures/pull/9666) | ErdosProblems/1023: [`erdos_1023.variants.erdos_kleitman`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000057), [`erdos_1023.variants.hunter`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000057) |
+| 2026-12-09 | [#9665](https://github.com/google-deepmind/formal-conjectures/pull/9665) | ErdosProblems/1026: [`erdos_1026`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000057), [`erdos_1026.variants.upper_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000057), [`erdos_1026.variants.lower_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000057), [`erdos_1026.variants.hanani`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000057) |
+| 2026-12-09 | [#9664](https://github.com/google-deepmind/formal-conjectures/pull/9664) | ErdosProblems/667: [`erdos_667.variants.ramsey_bounds`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000055) |
+| 2026-12-09 | [#9663](https://github.com/google-deepmind/formal-conjectures/pull/9663) | ErdosProblems/1037: [`erdos_1037.variants.cambie_chan_hunter`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000055) |
+| 2026-12-09 | [#9662](https://github.com/google-deepmind/formal-conjectures/pull/9662) | ErdosProblems/191: [`erdos_191.variants.three_colours`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000055) |
+| 2026-12-09 | [#9661](https://github.com/google-deepmind/formal-conjectures/pull/9661) | ErdosProblems/1008: [`erdos_1008.variants.three_quarters`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000055), [`erdos_1008.variants.lower_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000055) |
+| 2026-12-09 | [#9660](https://github.com/google-deepmind/formal-conjectures/pull/9660) | ErdosProblems/588: [`erdos_588.variants.sylvester`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000054), [`erdos_588.variants.three_lower`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000054), [`erdos_588.variants.three_not_isLittleO`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000054) |
+| 2026-12-09 | [#9659](https://github.com/google-deepmind/formal-conjectures/pull/9659) | ErdosProblems/211: [`erdos_211.variants.sharpness`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000054) |
+| 2026-12-09 | [#9658](https://github.com/google-deepmind/formal-conjectures/pull/9658) | ErdosProblems/210: [`erdos_210.variants.even_upper_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000054) |
 | 2026-12-09 | [#9657](https://github.com/google-deepmind/formal-conjectures/pull/9657) | Paper/UnitaryOrbitAmplification: [`unitary_orbit_amplification.variants.selfAdjoint`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000053) |
 | 2026-12-09 | [#9656](https://github.com/google-deepmind/formal-conjectures/pull/9656) | ErdosProblems/739: [`erdos_739.variants.aleph_zero`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052) |
 | 2026-12-09 | [#9655](https://github.com/google-deepmind/formal-conjectures/pull/9655) | ErdosProblems/627: [`erdos_627.variants.theta`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052), [`erdos_627.variants.lower`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052), [`erdos_627.variants.upper`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052), [`erdos_627.variants.limit_bounds`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000052) |
 | 2026-12-09 | [#9654](https://github.com/google-deepmind/formal-conjectures/pull/9654) | GreensOpenProblems/31: [`green_31.variants.upper_li69`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000051) |
 | 2026-12-09 | [#9306](https://github.com/google-deepmind/formal-conjectures/pull/9306) | ErdosProblems/794: [`erdos_794.variants.frankl_furedi`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000071) |
+| 2026-12-09 | [#8831](https://github.com/google-deepmind/formal-conjectures/pull/8831) | ErdosProblems/477: [`erdos_477.variants.S_sq`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000051), [`erdos_477.variants.degree_two_dvd_condition_b_ne_zero`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000051) |
 | 2026-12-09 | [#8781](https://github.com/google-deepmind/formal-conjectures/pull/8781) | WrittenOnTheWallII/GraphConjecture24: [`conjecture24`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000051) |
 | 2026-12-08 | [#9307](https://github.com/google-deepmind/formal-conjectures/pull/9307) | GreensOpenProblems/38: [`green_38.variants.best_upper`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000055) |
 | 2026-12-08 | [#9305](https://github.com/google-deepmind/formal-conjectures/pull/9305) | ErdosProblems/1079: [`erdos_1079`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-04-000084) |
@@ -107,39 +134,17 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 </details>
 
-<details><summary><b>42 open</b></summary>
+<details><summary><b>19 open</b></summary>
 
-- [#9937](https://github.com/google-deepmind/formal-conjectures/pull/9937) feat(Wikipedia/ArtinPrimitiveRootsConjecture): link Palomar-verified Lean proofs of all 4 `conditional_artin_primitive_roots` theorems
-- [#9677](https://github.com/google-deepmind/formal-conjectures/pull/9677) feat(Wikipedia/KeithNumber): link Palomar-verified Lean proof of `klazar_luca_keith_counting_bound`
-- [#9676](https://github.com/google-deepmind/formal-conjectures/pull/9676) feat(GreensOpenProblems/43): link Palomar-verified Lean proof of `general_exponent_lt_half`
-- [#9675](https://github.com/google-deepmind/formal-conjectures/pull/9675) feat(ErdosProblems/1109): link Palomar-verified Lean proofs of `erdos_sarkozy_lower` and `erdos_sarkozy_upper`
-- [#9674](https://github.com/google-deepmind/formal-conjectures/pull/9674) feat(ErdosProblems/785): link Palomar-verified Lean proofs of `danzer` and `chen_fang_sharp`
-- [#9673](https://github.com/google-deepmind/formal-conjectures/pull/9673) feat(ErdosProblems/1000): link Palomar-verified Lean proofs of 3 variants
-- [#9672](https://github.com/google-deepmind/formal-conjectures/pull/9672) feat(ErdosProblems/1057): link Palomar-verified Lean proof of `upper_bound`
-- [#9671](https://github.com/google-deepmind/formal-conjectures/pull/9671) feat(ErdosProblems/399): link Palomar-verified Lean proofs of `sum_two_squares` and `pollack_shapiro`
-- [#9670](https://github.com/google-deepmind/formal-conjectures/pull/9670) feat(ErdosProblems/5): link Palomar-verified Lean proof of `westzynthius`
-- [#9669](https://github.com/google-deepmind/formal-conjectures/pull/9669) feat(ErdosProblems/4): link Palomar-verified Lean proof of `rankin`
-- [#9668](https://github.com/google-deepmind/formal-conjectures/pull/9668) feat(ErdosProblems/1213): link Palomar-verified Lean proof of `hegyvari`
-- [#9667](https://github.com/google-deepmind/formal-conjectures/pull/9667) feat(ErdosProblems/1051): link Palomar-verified Lean proof of `rapid_growth`
-- [#9666](https://github.com/google-deepmind/formal-conjectures/pull/9666) feat(ErdosProblems/1023): link Palomar-verified Lean proofs of `erdos_kleitman` and `hunter`
-- [#9665](https://github.com/google-deepmind/formal-conjectures/pull/9665) feat(ErdosProblems/1026): link Palomar-verified Lean proofs of `erdos_1026` and 3 variants
-- [#9664](https://github.com/google-deepmind/formal-conjectures/pull/9664) feat(ErdosProblems/667): link Palomar-verified Lean proof of `ramsey_bounds`
-- [#9663](https://github.com/google-deepmind/formal-conjectures/pull/9663) feat(ErdosProblems/1037): link Palomar-verified Lean proof of `cambie_chan_hunter`
-- [#9662](https://github.com/google-deepmind/formal-conjectures/pull/9662) feat(ErdosProblems/191): link Palomar-verified Lean proof of `three_colours`
-- [#9661](https://github.com/google-deepmind/formal-conjectures/pull/9661) feat(ErdosProblems/1008): link Palomar-verified Lean proofs of `three_quarters` and `lower_bound`
-- [#9660](https://github.com/google-deepmind/formal-conjectures/pull/9660) feat(ErdosProblems/588): link Palomar-verified Lean proofs of `sylvester`, `three_lower`, `three_not_isLittleO`
-- [#9659](https://github.com/google-deepmind/formal-conjectures/pull/9659) feat(ErdosProblems/211): link Palomar-verified Lean proof of `sharpness`
-- [#9658](https://github.com/google-deepmind/formal-conjectures/pull/9658) feat(ErdosProblems/210): link Palomar-verified Lean proof of `even_upper_bound`
+- [#10154](https://github.com/google-deepmind/formal-conjectures/pull/10154) feat(CramerConjecture, ErdosProblems/233): link Palomar proof for Cramér 1936 RH bounds
+- [#10152](https://github.com/google-deepmind/formal-conjectures/pull/10152) feat(GreensOpenProblems/93): link Palomar proof for breuillard_varju
+- [#10151](https://github.com/google-deepmind/formal-conjectures/pull/10151) feat(Wikipedia/LonelyRunnerConjecture): link Palomar proof for tao_2017
 - [#8974](https://github.com/google-deepmind/formal-conjectures/pull/8974) feat(ErdosProblems/533): link Lean proof of `delta_four_eq_zero`
 - [#8883](https://github.com/google-deepmind/formal-conjectures/pull/8883) feat(ErdosProblems/133): link Lean proof of `lower_bound`
 - [#8835](https://github.com/google-deepmind/formal-conjectures/pull/8835) feat(ErdosProblems/668): link Lean proofs of `four_points` and `parts.ii`
-- [#8831](https://github.com/google-deepmind/formal-conjectures/pull/8831) feat(ErdosProblems/477): link Lean proofs of `S_sq` and `degree_two_dvd_condition_b_ne_zero`
 - [#8828](https://github.com/google-deepmind/formal-conjectures/pull/8828) feat(ErdosProblems/669): link Lean proofs of `upper_bound` and `limit_le`
 - [#8816](https://github.com/google-deepmind/formal-conjectures/pull/8816) feat(Paper/HallRatioConjecture): link Lean proof of `hallRatio_le_fractionalChromaticNumber`
-- [#8800](https://github.com/google-deepmind/formal-conjectures/pull/8800) feat(GreensOpenProblems/87): link Lean proof of `exists_tendsto`
-- [#8703](https://github.com/google-deepmind/formal-conjectures/pull/8703) Link Lean 4 proof of ChebyshevBias.knapowski_turan_natural_density_false
 - [#8611](https://github.com/google-deepmind/formal-conjectures/pull/8611) feat(Paper/RiemannZetaMoments): link a Lean proof of `moment_isEquiv₂`
-- [#8459](https://github.com/google-deepmind/formal-conjectures/pull/8459) feat(Paper/RiemannHypothesisEquivalents): link Lean proofs of five RH criteria
 - [#8399](https://github.com/google-deepmind/formal-conjectures/pull/8399) feat(ErdosProblems/50): link Lean proof of `erdos_50_singular`
 - [#8397](https://github.com/google-deepmind/formal-conjectures/pull/8397) feat(Wikipedia/RiemannZetaValues): link Lean proof of `infinite_irrational_at_odd`
 - [#8380](https://github.com/google-deepmind/formal-conjectures/pull/8380) feat(Wikipedia/PowerfulNumbersDensity): link Lean proofs of `asymptotic_erdos_szekeres`, `asymptotic_bateman_grosswald` and (conditional) `error_term_improvement`
@@ -149,7 +154,6 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 - [#8351](https://github.com/google-deepmind/formal-conjectures/pull/8351) feat(ErdosProblems/969): link a Lean proof of `erdos_969.variants.evelyn_linfoot`
 - [#8350](https://github.com/google-deepmind/formal-conjectures/pull/8350) feat(ErdosProblems/890): link a Lean proof of `erdos_890.variants.omega_limsup`
 - [#8349](https://github.com/google-deepmind/formal-conjectures/pull/8349) feat(Paper/RiemannZetaMoments): link a Lean proof of `moment_isEquiv₁`
-- [#8342](https://github.com/google-deepmind/formal-conjectures/pull/8342) feat(Wikipedia/ChebyshevBias): link a Lean proof of `littlewood_mod_four_sign_changes`
 - [#8316](https://github.com/google-deepmind/formal-conjectures/pull/8316) feat(Wikipedia/Mills): link a Lean proof of `exists'` and `exists_least` (no RH)
 
 </details>
@@ -169,8 +173,13 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 </details>
 
-<details><summary><b>2 open</b></summary>
+<details><summary><b>7 open</b></summary>
 
+- [#31724](https://github.com/facebookresearch/atlas-lean/pull/31724) MathlibExt: Prove Beurling–Ahlfors Bañuelos–Janakiraman upper bound and Lehto lower bound (closes BeurlingAhlforsWanted)
+- [#31694](https://github.com/facebookresearch/atlas-lean/pull/31694) MathlibExt: Prove d=4 Cohn–Elkies (2003) and Rogers upper bounds and periodic approximation (SpherePackingDensityFourWanted)
+- [#31646](https://github.com/facebookresearch/atlas-lean/pull/31646) Domains: Prove LowDimensionalPersistenceWanted (Pantea 2012) and StronglyEndotacticPermanenceWanted (GMS 2014)
+- [#31628](https://github.com/facebookresearch/atlas-lean/pull/31628) MathlibExt: Refute the Berger–Coburn heat-flow conjecture on Fock space (closes BergerCoburnHeatFlowWanted)
+- [#31617](https://github.com/facebookresearch/atlas-lean/pull/31617) Domains: Prove ComplexBalancedNonExplosionWanted (ACKK 2018 Theorems 2 and 3)
 - [#13661](https://github.com/facebookresearch/atlas-lean/pull/13661) MathlibExt: Prove closed forms for the Möbius–Fermat and von Mangoldt–Fermat functions
 - [#13177](https://github.com/facebookresearch/atlas-lean/pull/13177) Prove eventual Jensen hyperbolicity for partitions into parts ≡ a (mod p)
 
