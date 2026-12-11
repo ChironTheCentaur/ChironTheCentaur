@@ -9,14 +9,25 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 <!-- UPSTREAM-TRACKER:BEGIN -->
 
-**120 pull requests accepted upstream · 163 problem statements proved · 7,395 theorems and lemmas in the accepted proofs · 28 open** <sub>(updated 2026-12-10)</sub>
+**131 pull requests accepted upstream · 176 problem statements proved · 10,474 theorems and lemmas in the accepted proofs · 19 open** <sub>(updated 2026-12-11)</sub>
 
 #### Google DeepMind · formal-conjectures
 
-<details><summary><b>114 accepted</b> · 163 statements proved · 6,979 theorems and lemmas</summary>
+<details><summary><b>125 accepted</b> · 176 statements proved · 10,058 theorems and lemmas</summary>
 
 | Merged | PR | What landed |
 |---|---|---|
+| 2026-12-11 | [#10154](https://github.com/google-deepmind/formal-conjectures/pull/10154) | CramerConjecture, ErdosProblems/233: [`erdos_233.variants.upper_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000052), [`cramer_conjecture.variants.conditional_rh`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000052) |
+| 2026-12-11 | [#10152](https://github.com/google-deepmind/formal-conjectures/pull/10152) | GreensOpenProblems/93: [`green_93.variants.breuillard_varju`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000048) |
+| 2026-12-11 | [#10151](https://github.com/google-deepmind/formal-conjectures/pull/10151) | Wikipedia/LonelyRunnerConjecture: [`lonely_runner_conjecture.variants.tao_2017`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000047) |
+| 2026-12-11 | [#8611](https://github.com/google-deepmind/formal-conjectures/pull/8611) | Paper/RiemannZetaMoments: [`moment_isEquiv₂`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000010) |
+| 2026-12-11 | [#8399](https://github.com/google-deepmind/formal-conjectures/pull/8399) | ErdosProblems/50: [`erdos_50_singular`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000061) |
+| 2026-12-11 | [#8397](https://github.com/google-deepmind/formal-conjectures/pull/8397) | Wikipedia/RiemannZetaValues: [`infinite_irrational_at_odd`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000056) |
+| 2026-12-11 | [#8376](https://github.com/google-deepmind/formal-conjectures/pull/8376) | Wikipedia/SumnerUniversalTournamentConjecture: [`sumner_conjecture.variants.el_sahili`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000050) |
+| 2026-12-11 | [#8357](https://github.com/google-deepmind/formal-conjectures/pull/8357) | Wikipedia/SkewesNumber: [`littlewood_pi_minus_li_infinite_sign_changes`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000040) |
+| 2026-12-11 | [#8351](https://github.com/google-deepmind/formal-conjectures/pull/8351) | ErdosProblems/969: [`erdos_969.variants.evelyn_linfoot`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000036) |
+| 2026-12-11 | [#8349](https://github.com/google-deepmind/formal-conjectures/pull/8349) | Paper/RiemannZetaMoments: [`moment_isEquiv₁`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000010) |
+| 2026-12-11 | [#8316](https://github.com/google-deepmind/formal-conjectures/pull/8316) | Wikipedia/Mills: [`exists'`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000032), [`exists_least`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000032) |
 | 2026-12-10 | [#9960](https://github.com/google-deepmind/formal-conjectures/pull/9960) | Wikipedia/UntouchableNumber: [`chen_zhao_untouchable_lower_density`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000053) |
 | 2026-12-10 | [#9937](https://github.com/google-deepmind/formal-conjectures/pull/9937) | Wikipedia/ArtinPrimitiveRootsConjecture: [`conditional_artin_primitive_roots.parts.i`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042), [`conditional_artin_primitive_roots.parts.ii`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042), [`conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_not_modeq_one`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042), [`conditional_artin_primitive_roots.variants.part_ii_power_squarefreePart_modeq_one`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-09-000042) |
 | 2026-12-10 | [#8800](https://github.com/google-deepmind/formal-conjectures/pull/8800) | GreensOpenProblems/87: [`green_87.variants.exists_tendsto`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000049) |
@@ -134,27 +145,18 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 </details>
 
-<details><summary><b>19 open</b></summary>
+<details><summary><b>10 open</b></summary>
 
-- [#10154](https://github.com/google-deepmind/formal-conjectures/pull/10154) feat(CramerConjecture, ErdosProblems/233): link Palomar proof for Cramér 1936 RH bounds
-- [#10152](https://github.com/google-deepmind/formal-conjectures/pull/10152) feat(GreensOpenProblems/93): link Palomar proof for breuillard_varju
-- [#10151](https://github.com/google-deepmind/formal-conjectures/pull/10151) feat(Wikipedia/LonelyRunnerConjecture): link Palomar proof for tao_2017
+- [#10217](https://github.com/google-deepmind/formal-conjectures/pull/10217) feat(Wikipedia/Mills): link Palomar proof for `Mills.lower_bound_of_RH`
+- [#10215](https://github.com/google-deepmind/formal-conjectures/pull/10215) feat(Wikipedia/OhbaConjecture, CernyConjecture): link Palomar proof for Ohba's conjecture and Shitov's bound
 - [#8974](https://github.com/google-deepmind/formal-conjectures/pull/8974) feat(ErdosProblems/533): link Lean proof of `delta_four_eq_zero`
 - [#8883](https://github.com/google-deepmind/formal-conjectures/pull/8883) feat(ErdosProblems/133): link Lean proof of `lower_bound`
 - [#8835](https://github.com/google-deepmind/formal-conjectures/pull/8835) feat(ErdosProblems/668): link Lean proofs of `four_points` and `parts.ii`
 - [#8828](https://github.com/google-deepmind/formal-conjectures/pull/8828) feat(ErdosProblems/669): link Lean proofs of `upper_bound` and `limit_le`
 - [#8816](https://github.com/google-deepmind/formal-conjectures/pull/8816) feat(Paper/HallRatioConjecture): link Lean proof of `hallRatio_le_fractionalChromaticNumber`
-- [#8611](https://github.com/google-deepmind/formal-conjectures/pull/8611) feat(Paper/RiemannZetaMoments): link a Lean proof of `moment_isEquiv₂`
-- [#8399](https://github.com/google-deepmind/formal-conjectures/pull/8399) feat(ErdosProblems/50): link Lean proof of `erdos_50_singular`
-- [#8397](https://github.com/google-deepmind/formal-conjectures/pull/8397) feat(Wikipedia/RiemannZetaValues): link Lean proof of `infinite_irrational_at_odd`
-- [#8380](https://github.com/google-deepmind/formal-conjectures/pull/8380) feat(Wikipedia/PowerfulNumbersDensity): link Lean proofs of `asymptotic_erdos_szekeres`, `asymptotic_bateman_grosswald` and (conditional) `error_term_improvement`
+- [#8380](https://github.com/google-deepmind/formal-conjectures/pull/8380) feat(Wikipedia/PowerfulNumbersDensity): link Lean proofs of `asymptotic_erdos_szekeres` and `asymptotic_bateman_grosswald`
 - [#8377](https://github.com/google-deepmind/formal-conjectures/pull/8377) feat(Wikipedia/RefactorableNumber): link Lean proofs of `refactorable_hasDensity_zero` and `no_three_consecutive_refactorable`
-- [#8376](https://github.com/google-deepmind/formal-conjectures/pull/8376) feat(Wikipedia/SumnerUniversalTournamentConjecture): link Lean proof of `sumner_conjecture.variants.el_sahili`
-- [#8357](https://github.com/google-deepmind/formal-conjectures/pull/8357) feat(Wikipedia/SkewesNumber): link a Lean proof of Littlewood's sign-change theorem
-- [#8351](https://github.com/google-deepmind/formal-conjectures/pull/8351) feat(ErdosProblems/969): link a Lean proof of `erdos_969.variants.evelyn_linfoot`
 - [#8350](https://github.com/google-deepmind/formal-conjectures/pull/8350) feat(ErdosProblems/890): link a Lean proof of `erdos_890.variants.omega_limsup`
-- [#8349](https://github.com/google-deepmind/formal-conjectures/pull/8349) feat(Paper/RiemannZetaMoments): link a Lean proof of `moment_isEquiv₁`
-- [#8316](https://github.com/google-deepmind/formal-conjectures/pull/8316) feat(Wikipedia/Mills): link a Lean proof of `exists'` and `exists_least` (no RH)
 
 </details>
 
