@@ -9,14 +9,18 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 <!-- UPSTREAM-TRACKER:BEGIN -->
 
-**131 pull requests accepted upstream · 176 problem statements proved · 10,474 theorems and lemmas in the accepted proofs · 19 open** <sub>(updated 2026-12-11)</sub>
+**135 pull requests accepted upstream · 183 problem statements proved · 11,070 theorems and lemmas in the accepted proofs · 15 open** <sub>(updated 2026-12-12)</sub>
 
 #### Google DeepMind · formal-conjectures
 
-<details><summary><b>125 accepted</b> · 176 statements proved · 10,058 theorems and lemmas</summary>
+<details><summary><b>129 accepted</b> · 183 statements proved · 10,654 theorems and lemmas</summary>
 
 | Merged | PR | What landed |
 |---|---|---|
+| 2026-12-12 | [#10217](https://github.com/google-deepmind/formal-conjectures/pull/10217) | Wikipedia/Mills: [`lower_bound_of_RH`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000045) |
+| 2026-12-12 | [#10215](https://github.com/google-deepmind/formal-conjectures/pull/10215) | Wikipedia/OhbaConjecture, CernyConjecture: [`shitov_upper_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000042), [`ohba_conjecture`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000042) |
+| 2026-12-12 | [#8380](https://github.com/google-deepmind/formal-conjectures/pull/8380) | Wikipedia/PowerfulNumbersDensity: [`asymptotic_erdos_szekeres`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000054), [`asymptotic_bateman_grosswald`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-11-000054) |
+| 2026-12-12 | [#8377](https://github.com/google-deepmind/formal-conjectures/pull/8377) | Wikipedia/RefactorableNumber: [`refactorable_hasDensity_zero`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000022), [`no_three_consecutive_refactorable`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-12-000022) |
 | 2026-12-11 | [#10154](https://github.com/google-deepmind/formal-conjectures/pull/10154) | CramerConjecture, ErdosProblems/233: [`erdos_233.variants.upper_bound`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000052), [`cramer_conjecture.variants.conditional_rh`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000052) |
 | 2026-12-11 | [#10152](https://github.com/google-deepmind/formal-conjectures/pull/10152) | GreensOpenProblems/93: [`green_93.variants.breuillard_varju`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000048) |
 | 2026-12-11 | [#10151](https://github.com/google-deepmind/formal-conjectures/pull/10151) | Wikipedia/LonelyRunnerConjecture: [`lonely_runner_conjecture.variants.tao_2017`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-10-000047) |
@@ -145,17 +149,13 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 </details>
 
-<details><summary><b>10 open</b></summary>
+<details><summary><b>6 open</b></summary>
 
-- [#10217](https://github.com/google-deepmind/formal-conjectures/pull/10217) feat(Wikipedia/Mills): link Palomar proof for `Mills.lower_bound_of_RH`
-- [#10215](https://github.com/google-deepmind/formal-conjectures/pull/10215) feat(Wikipedia/OhbaConjecture, CernyConjecture): link Palomar proof for Ohba's conjecture and Shitov's bound
 - [#8974](https://github.com/google-deepmind/formal-conjectures/pull/8974) feat(ErdosProblems/533): link Lean proof of `delta_four_eq_zero`
 - [#8883](https://github.com/google-deepmind/formal-conjectures/pull/8883) feat(ErdosProblems/133): link Lean proof of `lower_bound`
 - [#8835](https://github.com/google-deepmind/formal-conjectures/pull/8835) feat(ErdosProblems/668): link Lean proofs of `four_points` and `parts.ii`
 - [#8828](https://github.com/google-deepmind/formal-conjectures/pull/8828) feat(ErdosProblems/669): link Lean proofs of `upper_bound` and `limit_le`
 - [#8816](https://github.com/google-deepmind/formal-conjectures/pull/8816) feat(Paper/HallRatioConjecture): link Lean proof of `hallRatio_le_fractionalChromaticNumber`
-- [#8380](https://github.com/google-deepmind/formal-conjectures/pull/8380) feat(Wikipedia/PowerfulNumbersDensity): link Lean proofs of `asymptotic_erdos_szekeres` and `asymptotic_bateman_grosswald`
-- [#8377](https://github.com/google-deepmind/formal-conjectures/pull/8377) feat(Wikipedia/RefactorableNumber): link Lean proofs of `refactorable_hasDensity_zero` and `no_three_consecutive_refactorable`
 - [#8350](https://github.com/google-deepmind/formal-conjectures/pull/8350) feat(ErdosProblems/890): link a Lean proof of `erdos_890.variants.omega_limsup`
 
 </details>
