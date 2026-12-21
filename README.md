@@ -9,14 +9,15 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 <!-- UPSTREAM-TRACKER:BEGIN -->
 
-**154 pull requests accepted upstream · 501 problem statements proved · 19,156 theorems and lemmas in the accepted proofs · 11 open** <sub>(updated 2026-12-20)</sub>
+**155 pull requests accepted upstream · 505 problem statements proved · 19,282 theorems and lemmas in the accepted proofs · 10 open** <sub>(updated 2026-12-21)</sub>
 
 #### Google DeepMind · formal-conjectures
 
-<details><summary><b>148 accepted</b> · 501 statements proved · 18,740 theorems and lemmas</summary>
+<details><summary><b>149 accepted</b> · 505 statements proved · 18,866 theorems and lemmas</summary>
 
 | Merged | PR | What landed |
 |---|---|---|
+| 2026-12-20 | [#10785](https://github.com/google-deepmind/formal-conjectures/pull/10785) | Palomar: [`killed_by_rank.variants.field`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000156), [`killed_by_rank.variants.reduced_base`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000156), [`wedderburn_albert_degree_three_cyclic`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000156), [`jacobson_conjecture_of_right_noetherian`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000156) |
 | 2026-12-19 | [#10843](https://github.com/google-deepmind/formal-conjectures/pull/10843) | Palomar: [`zariski_cancellation_problem.variants.false_pos_card`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`furstenberg_two_three`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`problem_10_61.variants.almost_every`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`sheehan_conjecture.variants.thomassen`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`mean_value_problem_leq_4`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`smyth_three_variable_linear_mahler_measure`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`noether_problem.variants.four`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`irrational_three`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184) |
 | 2026-12-19 | [#10834](https://github.com/google-deepmind/formal-conjectures/pull/10834) | Palomar: [`mathoverflow_508539`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096), [`gyarfas_sumner_conjecture.variants.radius_two`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096), [`seymour_second_neighborhood_conjecture.variants.min_outdegree_le_six`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096), [`seymour_second_neighborhood_conjecture.variants.chen_shen_yuster`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096), [`tournament_anti_sidorenko_spider234`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096), [`conjecture16`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096) |
 | 2026-12-19 | [#10798](https://github.com/google-deepmind/formal-conjectures/pull/10798) | Palomar: [`erdos_915.variants.edge_disjoint`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175), [`burning_number_conjecture.variants.norin_turcotte`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175), [`eisenbud_green_harris.variants.clements_lindstrom`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175), [`alon_saks_seymour_conjecture`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175), [`alon_saks_seymour_conjecture.variants.huang_sudakov`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175), [`tournament_anti_sidorenko_single_even_degree_tree`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175), [`tuza_conjecture.variants.haxell`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000175) |
@@ -168,10 +169,9 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 </details>
 
-<details><summary><b>2 open</b></summary>
+<details><summary><b>1 open</b></summary>
 
 - [#10894](https://github.com/google-deepmind/formal-conjectures/pull/10894) feat(Palomar): link PALOMAR-2026-12-19-000291 (`DeligneGroupSchemesCancellationQuantumLoopsAndSemiringsVI`, 10 theorems)
-- [#10785](https://github.com/google-deepmind/formal-conjectures/pull/10785) feat(Palomar): link PALOMAR-2026-12-18-000156 (`GroupSchemesWedderburnAlbertAndHersteinJacobsonI`, 4 theorems)
 
 </details>
 
