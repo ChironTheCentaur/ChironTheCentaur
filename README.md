@@ -9,14 +9,15 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 
 <!-- UPSTREAM-TRACKER:BEGIN -->
 
-**155 pull requests accepted upstream · 505 problem statements proved · 19,282 theorems and lemmas in the accepted proofs · 10 open** <sub>(updated 2026-12-21)</sub>
+**156 pull requests accepted upstream · 515 problem statements proved · 19,636 theorems and lemmas in the accepted proofs · 9 open** <sub>(updated 2026-12-22)</sub>
 
 #### Google DeepMind · formal-conjectures
 
-<details><summary><b>149 accepted</b> · 505 statements proved · 18,866 theorems and lemmas</summary>
+<details><summary><b>150 accepted</b> · 515 statements proved · 19,220 theorems and lemmas</summary>
 
 | Merged | PR | What landed |
 |---|---|---|
+| 2026-12-21 | [#10894](https://github.com/google-deepmind/formal-conjectures/pull/10894) | Palomar: [`zariski_cancellation_problem.variants.dim_one`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291), [`kourovka_19_25`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291), [`kourovka_20_49.variants.solvable`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291), [`exists_semiring_unique_left_maximal_not_unique_right_maximal`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291), [`tough_error_models.variants.lower_bound_of_one_mem`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291), [`killed_by_rank.variants.commutative`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291), [`unitary_orbit_amplification.variants.order_two`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291), [`unitary_orbit_amplification.variants.strict_decrease`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291), [`agoh_giuga.variants.le_primeFactors_card_of_isStrongGiuga`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291), [`csorgo_abelian_inner_mapping_class_three`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000291) |
 | 2026-12-20 | [#10785](https://github.com/google-deepmind/formal-conjectures/pull/10785) | Palomar: [`killed_by_rank.variants.field`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000156), [`killed_by_rank.variants.reduced_base`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000156), [`wedderburn_albert_degree_three_cyclic`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000156), [`jacobson_conjecture_of_right_noetherian`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000156) |
 | 2026-12-19 | [#10843](https://github.com/google-deepmind/formal-conjectures/pull/10843) | Palomar: [`zariski_cancellation_problem.variants.false_pos_card`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`furstenberg_two_three`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`problem_10_61.variants.almost_every`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`sheehan_conjecture.variants.thomassen`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`mean_value_problem_leq_4`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`smyth_three_variable_linear_mahler_measure`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`noether_problem.variants.four`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184), [`irrational_three`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000184) |
 | 2026-12-19 | [#10834](https://github.com/google-deepmind/formal-conjectures/pull/10834) | Palomar: [`mathoverflow_508539`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096), [`gyarfas_sumner_conjecture.variants.radius_two`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096), [`seymour_second_neighborhood_conjecture.variants.min_outdegree_le_six`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096), [`seymour_second_neighborhood_conjecture.variants.chen_shen_yuster`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096), [`tournament_anti_sidorenko_spider234`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096), [`conjecture16`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-19-000096) |
@@ -166,12 +167,6 @@ A theorem is listed when an accepted pull request adds a `formal_proof` link to 
 | 2026-12-08 | [#8368](https://github.com/google-deepmind/formal-conjectures/pull/8368) | Wikipedia/ColossallyAbundantNumber: [`alaoglu_erdos_prime_or_semiprime_ratio`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000056), [`encard_colossallyAbundant_maximizers_le_four`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000056) |
 | 2026-12-08 | [#8354](https://github.com/google-deepmind/formal-conjectures/pull/8354) | Wikipedia/DirichletDivisorProblem: [`divisor_error_dirichlet`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072), [`divisor_error_hardy`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-05-000072) |
 | 2026-12-08 | [#8348](https://github.com/google-deepmind/formal-conjectures/pull/8348) | Wikipedia/ColossallyAbundantNumber: [`infinite_colossallyAbundant`](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-07-000056) |
-
-</details>
-
-<details><summary><b>1 open</b></summary>
-
-- [#10894](https://github.com/google-deepmind/formal-conjectures/pull/10894) feat(Palomar): link PALOMAR-2026-12-19-000291 (`DeligneGroupSchemesCancellationQuantumLoopsAndSemiringsVI`, 10 theorems)
 
 </details>
 
